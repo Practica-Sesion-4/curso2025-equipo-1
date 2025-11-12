@@ -19,3 +19,54 @@ Flujo elegido: GitHub Flow
 -   **Versiones de release (solo Git Flow):** `release/<version>`
     
     -   Ej: `release/1.2.0`
+
+### 4.2 Convención de commits (Conventional Commits + ejemplos)
+
+**Formato:**
+
+```
+<type>(<scope>): <mensaje en imperativo>
+
+```
+
+**Tipos comunes:**
+
+-   `feat` (nueva funcionalidad)
+    
+-   `fix` (arreglo de bug)
+    
+-   `docs` (documentación)
+    
+-   `chore` (mantenimiento, ajustes no funcionales)
+    
+-   `refactor` (cambia estructura sin cambiar comportamiento)
+    
+-   `test` (añade o ajusta pruebas)
+    
+-   `build` (cambios en build, dependencias)
+    
+-   `ci` (cambios en pipelines)
+    
+
+**Scope** (opcional): `api`, `db`, `ui`, `infra`, `auth`, etc.
+
+**Ejemplos buenos:**
+
+```text
+feat(api): añade endpoint /health
+fix(auth): corrige validación de token expirado
+docs(readme): agrega diagrama de flujo git
+refactor(db): separa repositorio de consultas
+ci(workflow): agrega job de build en PRs
+chore(repo): inicializa .gitignore y license
+
+```
+
+**Ejemplos a evitar:**
+
+```text
+update files
+fix stuff
+final version
+
+```
